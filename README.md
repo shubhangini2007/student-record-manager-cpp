@@ -11,6 +11,7 @@ A console application to manage student records, built with C++ classes and a me
 - Input validation (marks 0 to 100, positive roll numbers, non-empty names)
 - Duplicate roll numbers are rejected
 - Invalid menu choices and non-numeric input are handled
+- [Menu screenshot](screenshot.png)
 
 ## Concepts used
 Classes and encapsulation (private data, getters, setters), arrays of objects, functions with pass-by-reference, a menu loop with `switch`, input validation.
